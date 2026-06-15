@@ -13,8 +13,10 @@ from __future__ import annotations
 import argparse
 import sys
 
+
 import dash
 import dash_bootstrap_components as dbc
+import os
 
 from config import load_settings
 from database import Database
@@ -28,9 +30,8 @@ logger = get_logger(__name__)
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p = argparse.ArgumentParser(description="Painel visual de Necessidade de Compra.")
-    p.add_argument("--port",  type=int, default=8050, help="Porta HTTP (default: 8050).")
-    p.add_argument("--host",  type=str, default="127.0.0.1",
-                   help="Host de escuta (default: 127.0.0.1).")
+    p.add_argument("--port",type=int,default=int(os.getenv("PORT", 8050)))
+    p.add_argument("--host",type=str,default="0.0.0.0")
     p.add_argument("--debug", action="store_true",
                    help="Ativa modo debug com hot-reload.")
     return p.parse_args(argv)
