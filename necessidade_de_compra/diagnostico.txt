@@ -1,0 +1,5 @@
+Total linhas: 506
+Colunas: ['cod_loja', 'loja_descricao_codigo', 'loja_codigo_descricao', 'loja_grupo_descricao_codigo', 'loja_grupo_codigo_descricao', 'cod_produto', 'produto_codigo_descricao', 'produto_descricao_codigo', 'cod_cor', 'cor_codigo_descricao', 'cor_descricao_codigo', 'cod_tam', 'grupo_codigo_descricao', 'grupo_descricao_codigo', 'subgrupo_codigo_descricao', 'subgrupo_descricao_codigo', 'departamento_codigo_descricao', 'departamento_descricao_codigo', 'marca_codigo_descricao', 'marca_descricao_codigo', 'quantidade_faturada', 'saldo']
+
+cod_loja únicos: ['1', '2', '3', '4']
+loja_codigo_descricao sample: ['1 - PARAISO CALCADOS - MACARTE', '2 - PARAISO CALCADOS - MACANEIRO', '3 - CRISPIM GARCIA', '4 - CRISPIM CCF']
